@@ -1,0 +1,111 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+:root {
+  /* Paleta de cores para loja de bolos - tons quentes e delicados */
+  --background: #ffffff; /* Fundo geral limpo */
+  --foreground: #374151; /* Texto principal */
+  --card: #fefce8; /* Fundo dos cartões de produtos */
+  --card-foreground: #374151; /* Texto dentro dos cartões */
+  --popover: #ffffff; /* Fundo de pop-ups */
+  --popover-foreground: #374151; /* Texto em pop-ups */
+  --primary: #d97706; /* Botões de CTA - amber-600 */
+  --primary-foreground: #ffffff; /* Texto em botões de CTA */
+  --secondary: #f97316; /* Detalhes decorativos - orange-500 */
+  --secondary-foreground: #ffffff; /* Texto em detalhes decorativos */
+  --muted: #fefce8; /* Textos secundários */
+  --muted-foreground: #374151; /* Texto secundário */
+  --accent: #f97316; /* Hover effects e detalhes */
+  --accent-foreground: #ffffff; /* Texto em detalhes de acento */
+  --destructive: #ea580c; /* Botões de remoção */
+  --destructive-foreground: #ffffff; /* Texto em botões de remoção */
+  --border: #e5e7eb; /* Bordas de cartões e seções */
+  --input: #fefce8; /* Fundo de campos de entrada */
+  --ring: rgba(217, 119, 6, 0.5); /* Animação de foco */
+  --radius: 0.5rem; /* Arredondamento de bordas */
+  --sidebar: #fefce8; /* Fundo da barra lateral */
+  --sidebar-foreground: #374151; /* Texto da barra lateral */
+  --sidebar-primary: #d97706; /* Destaques da barra lateral */
+  --sidebar-primary-foreground: #ffffff; /* Texto em destaques */
+  --sidebar-accent: #f97316; /* Detalhes na barra lateral */
+  --sidebar-accent-foreground: #ffffff; /* Texto em detalhes da barra lateral */
+  --sidebar-border: #e5e7eb; /* Bordas da barra lateral */
+  --sidebar-ring: rgba(217, 119, 6, 0.5); /* Animação de foco na barra lateral */
+}
+
+.dark {
+  --background: #0f172a;
+  --foreground: #f1f5f9;
+  --card: #1e293b;
+  --card-foreground: #f1f5f9;
+  --popover: #0f172a;
+  --popover-foreground: #f1f5f9;
+  --primary: #f97316;
+  --primary-foreground: #0f172a;
+  --secondary: #334155;
+  --secondary-foreground: #f1f5f9;
+  --muted: #1e293b;
+  --muted-foreground: #94a3b8;
+  --accent: #334155;
+  --accent-foreground: #f1f5f9;
+  --destructive: #dc2626;
+  --destructive-foreground: #f1f5f9;
+  --border: #334155;
+  --input: #1e293b;
+  --ring: rgba(249, 115, 22, 0.5);
+  --sidebar: #1e293b;
+  --sidebar-foreground: #f1f5f9;
+  --sidebar-primary: #f97316;
+  --sidebar-primary-foreground: #0f172a;
+  --sidebar-accent: #334155;
+  --sidebar-accent-foreground: #f1f5f9;
+  --sidebar-border: #334155;
+  --sidebar-ring: rgba(249, 115, 22, 0.5);
+}
+
+@theme inline {
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
